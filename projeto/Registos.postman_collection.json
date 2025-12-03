@@ -1,0 +1,467 @@
+{
+	"info": {
+		"_postman_id": "79ed6bbb-55cc-41af-bee1-e01e115af882",
+		"name": "Registos",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "31367690"
+	},
+	"item": [
+		{
+			"name": "http://127.0.0.1:8080/register/paciente",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"nome\":\"Pedro António\",\r\n    \"nome_utilizador\":\"peant\",\r\n    \"password\":\"123\",\r\n    \"email\":\"pedroantonio@gmail.com\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8080/register/paciente",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"register",
+						"paciente"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://127.0.0.1:8080/register/assistente",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"nome\":\"Fábio Cardoso\",\r\n    \"nome_utilizador\":\"fcardoso\",\r\n    \"password\":\"123\",\r\n    \"email\":\"fabio@gmail.com\",\r\n    \"info_contrato\":\"Contrato válido até 22/04/2025\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8080/register/assistente",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"register",
+						"assistente"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://127.0.0.1:8080/register/enfermeiro",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"nome\":\"Alexandre\",\r\n    \"nome_utilizador\":\"alex\",\r\n    \"password\":\"123\",\r\n    \"email\":\"alex@gmail.com\",\r\n    \"info_contrato\":\"Contrato válido até 12/01/2028\",\r\n    \"especialidade\":\"Pediátrica\",\r\n    \"posicao_servico\":\"23\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8080/register/enfermeiro",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"register",
+						"enfermeiro"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://127.0.0.1:8080/register/medico",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"nome\":\"Mário\",\r\n    \"nome_utilizador\":\"mar\",\r\n    \"password\":\"123\",\r\n    \"email\":\"mario@gmail.com\",\r\n    \"info_contrato\":\"Contrato válido até 12/03/2027\",\r\n    \"especialidade\":\"Dermatologia\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8080/register/medico",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"register",
+						"medico"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://127.0.0.1:8080/user",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"nome_utilizador\":\"peant\",\r\n    \"password\":\"123\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8080/user",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"user"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://127.0.0.1:8080/consulta",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21lX3V0aWxpemFkb3IiOiJwZWFudCJ9.qAS0XDOvzvHtoyG4OGY8rruCZccIgWhEJWOttI7lWvc\",\r\n    \"medico_id\":\"29\",\r\n    \"especialidade\":\"Dermatologia\",\r\n    \"data\":\"12/07/2024\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8080/consulta",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"consulta"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://127.0.0.1:8080/consultas/26",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21lX3V0aWxpemFkb3IiOiJwZWFudCJ9.qAS0XDOvzvHtoyG4OGY8rruCZccIgWhEJWOttI7lWvc\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8080/consultas/26",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"consultas",
+						"26"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://127.0.0.1:8080/cirurgia",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21lX3V0aWxpemFkb3IiOiJmY2FyZG9zbyJ9.O8O1druNOUCSrcDQW2zrb4ZTickDnnz6Wp7kx_eAnsg\",\r\n    \"paciente_id\":\"1\",\r\n    \"medico_id\":\"4\",\r\n    \"nurses\":[[\"28\",\"Chefe Operacional\"],[\"23\",\"Enfermeira Auxiliar\"]],\r\n    \"data\":\"11/09/2024\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8080/cirurgia",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"cirurgia"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://127.0.0.1:8080/prescricoes",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21lX3V0aWxpemFkb3IiOiJtYXIifQ.2kDOAdT7YXlHYVeTUQ8EfRtTNTicQpnLHZazmDzCGNg\",\r\n    \"descricao\":\"Esta prescrição serve para poder comprar medicação para o tratamento da febre.\",\r\n    \"consulta_id\":\"12\",\r\n    \"validade\":\"28/06/2024\",\r\n    \"medicamentos\":[\r\n        {\r\n            \"nome_medicamento\":\"Brufen\",\r\n            \"dosagem_quantidade\":\"600\",\r\n            \"frequencia_toma\":\"A cada 8 horas\"\r\n        },\r\n        {\r\n            \"nome_medicamento\":\"Penicilina\",\r\n            \"dosagem_quantidade\":\"100\",\r\n            \"frequencia_toma\":\"Todos os dias às 9h\"\r\n        }\r\n    ]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8080/prescricoes",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"prescricoes"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://127.0.0.1:8080/prescricoes/26",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21lX3V0aWxpemFkb3IiOiJwZWFudCJ9.qAS0XDOvzvHtoyG4OGY8rruCZccIgWhEJWOttI7lWvc\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8080/prescricoes/26",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"prescricoes",
+						"26"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://127.0.0.1:8080/contas/17",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21lX3V0aWxpemFkb3IiOiJwZWFudCJ9.qAS0XDOvzvHtoyG4OGY8rruCZccIgWhEJWOttI7lWvc\",\r\n    \"quantia\":\"8700\",\r\n    \"metodo_pagamento\":\"MBway\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8080/contas/17",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"contas",
+						"17"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://127.0.0.1:8080/top3",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21lX3V0aWxpemFkb3IiOiJmY2FyZG9zbyJ9.O8O1druNOUCSrcDQW2zrb4ZTickDnnz6Wp7kx_eAnsg\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8080/top3",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"top3"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://127.0.0.1:8080/daily/2023-10-20",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21lX3V0aWxpemFkb3IiOiJmY2FyZG9zbyJ9.O8O1druNOUCSrcDQW2zrb4ZTickDnnz6Wp7kx_eAnsg\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8080/daily/2023-10-20",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"daily",
+						"2023-10-20"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "http://127.0.0.1:8080/report",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n    \"token\":\"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub21lX3V0aWxpemFkb3IiOiJmY2FyZG9zbyJ9.O8O1druNOUCSrcDQW2zrb4ZTickDnnz6Wp7kx_eAnsg\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://127.0.0.1:8080/report",
+					"protocol": "http",
+					"host": [
+						"127",
+						"0",
+						"0",
+						"1"
+					],
+					"port": "8080",
+					"path": [
+						"report"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
